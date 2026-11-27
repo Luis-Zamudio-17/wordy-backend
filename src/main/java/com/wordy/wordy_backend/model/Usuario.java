@@ -19,6 +19,9 @@ public class Usuario {
     @Column(name = "CONTRASENA_HASH")
     private String contrasenaHash;
 
+    @Column(name = "CORREO")
+    private String correo;
+
     @Column(name = "ID_ROL")
     private Integer idRol;
 
@@ -34,6 +37,8 @@ public class Usuario {
     public void setNombreUsuario(String nombreUsuario) { this.nombreUsuario = nombreUsuario; }
     public String getContrasenaHash() { return contrasenaHash; }
     public void setContrasenaHash(String contrasenaHash) { this.contrasenaHash = contrasenaHash; }
+    public String getCorreo() { return correo; }
+    public void setCorreo(String correo) { this.correo = correo; }
     public Integer getIdRol() { return idRol; }
     public void setIdRol(Integer idRol) { this.idRol = idRol; }
     public Integer getActivo() { return activo; }
